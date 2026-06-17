@@ -1,0 +1,6 @@
+{
+    "version": "1.0",
+    "theme": "light",
+    "language": "uk",
+    "defaultDataPath": "data/predictions.json"
+}
