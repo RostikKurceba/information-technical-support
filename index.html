@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Server Load Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AI-прогнозування навантаження сервера</h1>
+
+    <div class="card">
+
+        <label>
+            Поточне навантаження CPU (%)
+        </label>
+        <input type="number" id="cpu" min="0" max="100">
+
+        <label>
+            Кількість активних користувачів
+        </label>
+        <input type="number" id="users" min="0">
+
+        <label>
+            Використання пам'яті (%)
+        </label>
+        <input type="number" id="memory" min="0" max="100">
+
+        <button onclick="predictLoad()">
+            Побудувати прогноз
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
